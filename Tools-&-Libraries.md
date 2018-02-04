@@ -7,3 +7,20 @@
 * http://www.haproxy.org/
 * https://www.rabbitmq.com/
 * https://redis.io/
+
+
+# Analytics
+* https://heapanalytics.com
+* https://amplitude.com/
+* https://mixpanel.com/
+* https://www.hotjar.com/
+
+* https://www.kissmetrics.com/
+* https://www.adbeat.com/
+* https://www.adbeat.com/
+* https://www.alexa.com/
+* https://www.semrush.com/
+* https://www.quantcast.com
+
+# Planning
+* https://rework.withgoogle.com/guides/set-goals-with-okrs/steps/introduction/?utm_source=re:Work+Newsletter&utm_medium=email&utm_campaign=jan_newsletter_2018
