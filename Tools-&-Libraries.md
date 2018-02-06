@@ -24,6 +24,6 @@
 * https://rework.withgoogle.com/guides/set-goals-with-okrs/steps/introduction/?utm_source=re:Work+Newsletter&utm_medium=email&utm_campaign=jan_newsletter_2018
 
 #Project Management
-https://www.kanbanchi.com
-https://www.pivotaltracker.com
-https://asana.com
+* https://www.kanbanchi.com
+* https://www.pivotaltracker.com
+* https://asana.com
