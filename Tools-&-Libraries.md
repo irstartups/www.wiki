@@ -30,3 +30,6 @@
 
 # Marketing
 https://wideo.co/
+
+# Logging
+https://www.graylog.org/
