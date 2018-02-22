@@ -19,6 +19,7 @@
 * https://www.alexa.com/
 * https://www.semrush.com/
 * https://www.quantcast.com
+* https://gtmetrix.com/
 
 # Planning
 * https://rework.withgoogle.com/guides/set-goals-with-okrs/steps/introduction/?utm_source=re:Work+Newsletter&utm_medium=email&utm_campaign=jan_newsletter_2018
@@ -29,8 +30,8 @@
 * https://asana.com
 
 # Marketing
-https://wideo.co/
-https://builtwith.com/
+* https://wideo.co/
+* https://builtwith.com/
 
 # Logging
-https://www.graylog.org/
+* https://www.graylog.org/
