@@ -20,6 +20,8 @@
 * https://www.semrush.com/
 * https://www.quantcast.com
 * https://gtmetrix.com/
+* https://www.localytics.com/
+* https://www.appsflyer.com/
 
 # Planning
 * https://rework.withgoogle.com/guides/set-goals-with-okrs/steps/introduction/?utm_source=re:Work+Newsletter&utm_medium=email&utm_campaign=jan_newsletter_2018
