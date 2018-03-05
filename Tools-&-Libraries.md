@@ -38,5 +38,8 @@
 # Logging
 * https://www.graylog.org/
 
+# ERROR HANDLING
+* https://sentry.io/welcome/
+
 # Github
 * https://waffle.io/
